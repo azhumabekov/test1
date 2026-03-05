@@ -14,5 +14,5 @@ CREATE TABLE IF NOT EXISTS transactions (
     created_at TIMESTAMP NOT NULL
 );
 
-CREATE INDEX idx_transactions_created_at ON transactions(created_at);
-CREATE INDEX idx_accounts_account_number ON accounts(account_number);
+CREATE INDEX IF NOT EXISTS idx_transactions_created_at ON transactions(created_at);
+CREATE INDEX IF NOT EXISTS idx_accounts_account_number ON accounts(account_number);
