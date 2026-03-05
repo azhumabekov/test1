@@ -1,0 +1,16 @@
+HELP.md
+target/
+build/
+!build/libs/*.jar
+.gradle/
+*.log
+.git
+.gitignore
+README.md
+.DS_Store
+*.md
+!README.md
+.idea/
+*.iml
+logs/
+out/
